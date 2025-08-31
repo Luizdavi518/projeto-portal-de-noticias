@@ -1,23 +1,34 @@
-#featured {
-  img {
-    height: 100%;
-    object-fit: cover;
-  }
+#featured img {
+  height: 100%;
+  object-fit: cover;
 }
 
 .card {
-   border-radius: 4px;
-   overflow: hidden;
-   position: relative;
-   
-  &::before {
-    content:"";
-    position:absolute;
-    inset: 0;
-    top: 50%;
-    background: linear-gradient(
-      180 deg, 
-      transparent 0%,
-      #020617 100%);
-  }
+  border-radius: 4px;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Gradiente corrigido (180deg) */
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  top: 50%;
+  background: linear-gradient(
+    180deg,
+    transparent 0%,
+    #020617 100%
+  );
+}
+
+.card figcaption {
+  position: absolute;
+  bottom: 0px;
+  padding: 24px;
+}
+
+/* h2 dentro do figcaption */
+.card figcaption h2 {
+  margin-top: 8px;
 }
