@@ -1,4 +1,45 @@
-/* Utility classes */
+/* Utility classes - Texto */
+
+.text-2xl {
+  font: var(--h1);
+}
+.card figcaption h1.text-2xl,
+.card figcaption h2.text-2xl,
+.card figcaption h3.text-2xl,
+.text-2xl {
+  font: var(--h1);
+}
+
+.text-xl {
+  font: var(--h2);
+}
+.card figcaption h1.text-xl,
+.card figcaption h2.text-xl,
+.card figcaption h3.text-xl,
+.text-xl {
+  font: var(--h2);
+}
+
+.text-lg {
+  font: var(--h3);
+}
+.card figcaption h1.text-lg,
+.card figcaption h2.text-lg,
+.card figcaption h3.text-lg,
+.text-lg {
+  font: var(--h3);
+}
+
+.text-sm {
+  font: var(--text-sm);
+}
+.card figcaption span.text-sm,
+.card figcaption h2.text-sm,
+.text-sm {
+  font: var(--text-sm);
+}
+
+/* Utility classes - Grid e espaçamento */
 .grid {
   display: grid;
 }
@@ -13,20 +54,4 @@
 
 .gap-16 {
   gap: 16px;
-}
-
-.text-2xl {
-  font: var(--h1);
-}
-
-.text-xl {
-  font: var(--h2);
-}
-
-.text-lg {
-  font: var(--h3);
-}
-
-.text-sm {
-  font: var(--text-sm);
 }
